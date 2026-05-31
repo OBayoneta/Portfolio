@@ -1,0 +1,53 @@
+body {
+margin: 0;
+background-color: black;
+color: #39ff14;
+font-family: 'Orbitron', sans-serif;
+}
+
+/* HEADER */
+.header {
+text-align: center;
+padding: 40px;
+
+border-bottom: 2px solid #ff0000;
+}
+
+/* GLITCH NAME */
+.glitch {
+font-family: 'Creepster', cursive;
+font-size: 50px;
+color: #ff0000;
+
+text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000;
+animation: flicker 1.5s infinite;
+}
+
+/* FLICKER ANIMATION */
+@keyframes flicker {
+0% { opacity: 1; }
+45% { opacity: 0.8; }
+50% { opacity: 0.2; }
+55% { opacity: 1; }
+100% { opacity: 1; }
+}
+
+/* SECTIONS */
+section {
+margin: 20px;
+padding: 20px;
+
+background-color: #0a0a0a;
+border: 1px solid #39ff14;
+box-shadow: 0 0 10px #39ff14;
+}
+
+/* HEADINGS */
+h2 {
+color: #39ff14;
+text-shadow: 0 0 5px #39ff14;
+}
+
+h3 {
+color: #ff0000;
+}
